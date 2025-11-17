@@ -1,0 +1,5 @@
+print('hello pytohn')
+nome = input('digite seu nome')
+print(f'ola {nome}')
+print(2*'*')
+print(5*'*')
